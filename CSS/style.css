@@ -1,0 +1,503 @@
+
+
+/* NAVBAR LINKS STYLE */
+.navbar-nav .nav-link {
+    color: #444;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+}
+
+/*IN BIG SCREENS */
+@media (min-width: 992px) {
+    .navbar-nav .nav-link span {
+        display: none; }
+    
+    .navbar-nav .nav-link i {
+        font-size: 1.2rem;
+        margin: 0 !important;
+    }
+
+  
+    .navbar-nav .nav-link:hover {
+        color: #dc3545;
+    }
+}
+
+/* IN SMALL SCREENS */
+@media (max-width: 991px) {
+    .navbar-collapse {
+        background-color: #fff;
+        padding: 15px;
+      
+    }
+
+    .navbar-nav .nav-link {
+        padding: 12px 15px !important;
+        border-bottom: 1px solid #f8f9fa;
+        width: 100%;
+    }
+
+
+    .navbar-nav .nav-link span {
+        display: inline-block;
+        margin-left: 10px;
+        font-size: 1rem;
+    }
+
+    .navbar-nav .nav-link i {
+        width: 25px;
+        text-align: center;
+    }
+
+
+    .navbar-nav .avatar {
+        width: 30px;
+        height: 30px;
+    }
+}
+
+.navbar-nav .rounded-circle {
+    border: 2px solid orange;
+   
+}
+ /* REMOVE THE BLACK BORDER */
+ .navbar-toggler:focus,
+.navbar-toggler:active,
+.navbar-toggler-icon:focus {
+    outline: none !important;
+    box-shadow: none !important; 
+    border: none !important;
+}
+
+/* BODY STYLE */
+body{background-color: #FFFBEA;}
+
+/* wrapper for styling */
+.recipe-card-wrapper {
+    padding: 0 !important;
+    background-color: #fff;
+    border-radius: 30px;
+    overflow: hidden; 
+    box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+    max-width: 1200px;
+    margin: 30px auto;}
+
+/* main grid for position and space */
+.main-grid {
+    display: grid;
+    /* النسبة المطلوبة: 30% لليسار (الصورة) و 70% لليمين (التفاصيل) */
+    grid-template-columns: 0.4fr 0.6fr; 
+    height: 100%;
+    position: relative;
+    gap: 30px;
+}
+
+
+/* img section */
+.image-section {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    min-height: 600px;
+    overflow: hidden;}
+    
+.image-section .img-holder {
+    height: 100%;
+    width: 100%;
+}
+.image-section #meal-img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover; 
+    object-position: center; 
+display: block;
+border-top-left-radius: 30px;
+    border-bottom-left-radius: 30px;}
+
+
+/* badge styling */
+.rating-badge {
+    background-color: rgba(255, 255, 255, 0.9); /* خلفية بيضاء شفافة */
+    padding: 8px 15px;
+    border-radius: 15px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+.rating-badge small {
+    color: #888;
+}
+.badge-container {
+    position: absolute;
+    top: 20px; /* المسافة من فوق جوه الصورة */
+    left: 15px; /* المسافة من الشمال جوه الصورة */
+    z-index: 5;
+}
+
+/* quick stat styling */
+.quick-stats {
+    position: absolute; /* عشان تطير فوق الصورة */
+    bottom: 20px;       /* مكانها تحت */
+    left: 15px;
+    right: 15px;
+    background-color: white;
+    display: flex;      /* يخليهم جنب بعض كأعمدة */
+    justify-content: space-around;
+    align-items: center;
+    padding: 15px 10px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    z-index: 5;
+}
+
+.stat-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+.stat-box i { 
+    font-size: 1.2rem;
+    margin-bottom: 2px;
+}
+
+.stat-label {
+    font-size: 0.75rem;
+    color: #888; }
+
+.stat-value {
+    font-size: 0.9rem;
+    color: #333;
+    font-weight: 700;
+}
+
+.stat-divider {
+    width: 1px;
+    height: 30px;
+    background-color: #eee;
+}
+
+
+
+
+
+
+
+/* detailed section */
+.details-section {
+    display: flex;
+    flex-direction: column;
+    padding: 40px 0px 40px 0px; 
+    display: flex;
+    flex-direction: column;
+}
+
+.recipe-tags-wrapper {
+    display: flex; /* ده اللي بيخليهم جنب بعض حتى لو هما divs */
+       /* المسافة بين الـ divs */
+    margin-bottom: 15px;}
+ .tag-box {
+    display: inline-flex; /* بيخلي الـ div على قد المحتوى بالظبط */
+    align-items: center; 
+    padding: 0px 14px;   
+    font-size: 13px;
+    font-weight: 600px;}
+
+.tag-green {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+    border: 1px solid #c8e6c9; /* border خفيف بيحدد الشكل أكتر */
+}
+
+.tag-blue {
+    background-color: #e3f2fd;
+    color: #1565c0;
+    border: 1px solid #bbdefb;
+}
+
+/* meal title styling */
+.meal-title {
+    font-size: 28px;
+    font-weight: 800;
+    color: #1a1a1a;
+    margin-bottom: 8px;
+}
+
+.meal-desc {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* buttons on right side  */
+.actions-container-red {
+    display: flex;
+    gap: 10px;
+}
+.btn-action-white {
+    width: 45px;
+    height: 45px;
+    border-radius: 12px;
+    border: none;
+    background:#ffe1be;
+    color:#F54900;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;}
+
+.btn-action-white:hover{background-color: #FFD6A7;}
+
+/* customization of buttons */
+.custom-tabs {
+    border-bottom: 2px solid #eee !important;}
+
+.custom-tabs .nav-link {
+    border: none !important;
+    color: #888 !important;
+    font-weight: 700;
+    padding: 12px 20px;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.custom-tabs .nav-link:hover:not(.active) {
+   color: #242222c7 !important;
+    background-color:transparent !important; /* خلفية رمادي فاتحة شوية عشان يبان الهوفر */
+    border-radius: 8px;
+    
+}
+.custom-tabs .nav-link.active {
+    color: #ff5722 !important;
+    background: transparent !important;
+}
+
+.custom-tabs .nav-link.active::after {
+    content: "";
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: #ff5722;
+    border-radius: 10px;
+}
+
+/* CUSTOM ALERT */
+
+.custom-alert {
+    display: flex;
+    align-items: center;
+    background-color: #fff3e0;
+    border-left: 5px solid #ff9800;
+    padding: 15px;
+    border-radius: 12px;
+}
+
+.alert-icon {
+    font-size: 24px;
+    color: #ff9800;
+    margin-right: 15px;
+}
+
+.alert-title {
+    margin: 0;
+    font-weight: 700;
+    color: #e65100;
+}
+
+.alert-text {
+    margin: 0;
+    font-size: 13px;
+    color: #555;
+}
+
+/* BTN COLOR AND TRANSITION AND HOVER */
+
+.btn-orange-main {
+    /* تدرج ألوان من الأحمر للأورنج */
+    background: linear-gradient(45deg, #e63946, #ff5722) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 15px;
+    font-weight: 600;
+    font-size: 16px;
+    text-transform: uppercase;
+    padding: 8px 16px;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); 
+    box-shadow: 0 4px 15px rgba(230, 57, 70, 0.3); 
+}
+
+.btn-orange-main:hover{transform: scale(1.03);
+box-shadow: 0 10px 25px rgba(230, 57, 70, 0.4);}
+
+
+/* tab content scrollbar */
+
+.tab-content {
+    max-height: 400px;
+    overflow-y: auto;
+    padding-right:20px;
+    scrollbar-gutter: stable;
+}
+
+.tab-content::-webkit-scrollbar {
+    width: 6px;}
+
+.tab-content::-webkit-scrollbar-track {
+    background: #fff5f2;
+    border-radius: 10px;
+}
+
+.tab-content::-webkit-scrollbar-thumb {
+    background: #ffdbd1; /* لون البينك الفاتح اللي في الصورة */
+    border-radius: 10px;
+    transition: background 0.3s ease;
+}
+.tab-content::-webkit-scrollbar-thumb:hover {
+    background: #ff5722;}
+
+    .recipe-inner-card {
+    background-color: #fdf6ec; 
+    border-radius: 10px;
+    padding: 25px;
+}
+
+/* numbers on the ingredients */
+{
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+/* ingredients  list */
+
+.recipe-step-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px; /* مسافة بين كل مكون والتاني */
+ gap: 30px;}
+
+ .recipe-step-item p{margin: 0%;}
+
+ .step-number {
+    width: 28px;
+    height: 28px;
+    background-color: #ff6b00;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 14px;
+    flex-shrink: 0;}
+
+    /* instructure styling */
+    .instruction-item {
+    display: flex;
+    margin-bottom: 20px;
+    gap: 15px;
+}
+
+.step-badge {
+    width: 45px;
+    height: 45px;
+    background-color: #ff6b00; /* البرتقالي بتاعك */
+    color: white;
+    border-radius: 25%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+step-content p {
+    margin: 0;
+    font-size: 15px;
+    color: #444;
+    line-height: 1.5;
+}
+
+
+/* nutrition styling */
+
+.nutrition-card {
+    background: #f8f9fa;
+    border-radius: 12px;
+    padding: 20px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nutrition-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.icon-box {
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+.bg-orange-light { background-color: #fff2e6; }
+.text-orange { color: #ff8c00; }
+
+.bg-blue-light { background-color: #e6f0ff; }
+.text-blue { color: #007bff; }
+
+.bg-yellow-light { background-color: #fef9e7; }
+.text-yellow { color: #f1c40f; }
+
+.bg-red-light { background-color: #ffe6e6; }
+.text-red { color: #e74c3c; }
+
+.nutrition-label {
+    font-weight: 500;
+    color: #444;
+}
+
+.nutrition-value {
+    font-size: 18px;
+    color: #000;
+}
+
+/* tips container */
+#tips-container {
+    padding: 10px 0;
+}
+
+.chef-tip-item {
+    background-color: #fff9f0;
+    border-left: 5px solid #ff6b00;
+    border-radius: 8px 15px 15px 8px;
+    padding: 18px 20px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 15px;}
+
+    .tip-check-icon {
+    color: #ff6b00;
+    font-size: 22px;
+    flex-shrink: 0;}
+
+    .tip-text {
+    margin: 0;
+    font-size: 15px;
+    color: #444;
+    }
+
+    

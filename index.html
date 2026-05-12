@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What's For Dinner</title>
+    <!-- fontawesom -->
+    <link rel="stylesheet" href="CSS/all.min.css">
+    <!--bootstrap -->
+    <link rel="stylesheet" href="CSS/bootstrap.min.css">
+    <!-- css -->
+     <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+ <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom  py-3">
+        <div class="container">
+            <div class="navbar-brand d-flex align-items-center" href="#">
+    <div class="logo-icon-wrapper d-flex align-items-center justify-content-center bg-danger rounded-circle me-3" style="width: 45px; height: 45px; box-shadow: 0 10px 15px -13px;">
+        <i class="fa-solid fa-utensils text-white fs-5"></i>
+    </div>
+                <div class="logo-text">
+                    <h1 class="h5 mb-0 fw-bold fs-4">What's For Dinner</h1>
+                    <p class="mb-0 text-muted" style="font-size: .875rem;">Your daily meal inspiration</p>
+                </div>
+</div>
+<button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#recipeNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+  <div class="collapse navbar-collapse" id="recipeNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item ">
+                        <a class="nav-link" href="#"><i class="fa-regular fa-bookmark me-2"></i><span>Saved Recipes</span></a>
+                    </li>
+                    <li class="nav-item ">
+                        <a class="nav-link" href="#"><i class="fa-solid fa-clock-rotate-left me-2"></i><span>Recent</span></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#"><i class="fa-solid fa-gear me-2"></i><span>Settings</span></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link d-flex align-items-center" href="#">
+                            <img src="IMAGES/avatar-4.jpg" class="rounded-circle " alt="User" style="width: 40PX; height: 40PX;">
+                            <span>Profile</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <main class="container">
+        <div class="recipe-card-wrapper">
+            <div class="main-grid">
+                
+                <section class="image-section">
+                  
+                    <div class="img-holder">
+                        <img id="meal-img" src="IMAGES/photo-1612874742237-6526221588e3.jpg" alt="Meal Image">
+                    </div>
+
+  <div class="badge-container">
+                        <span class="rating-badge">
+                            <i class="fa-solid fa-star text-warning"></i> 
+                            <span id="meal-rating">4.8</span> 
+                            <small class="text-muted">(<span id="meal-reviews">234</span> reviews)</small>
+                        </span>
+                    </div>
+                  
+<div class="quick-stats">
+    <div class="stat-box">
+        <i class="fa-regular fa-clock text-warning"></i>
+        <span class="stat-label">Prep Time</span>
+        <strong id="prep-time" class="stat-value">15 min</strong>
+    </div>
+
+    <div class="stat-divider"></div>
+
+    <div class="stat-box">
+        <i class="fa-solid fa-fire text-danger"></i>
+        <span class="stat-label">Cook Time</span>
+        <strong id="cook-time" class="stat-value">20 min</strong>
+    </div>
+
+    <div class="stat-divider"></div>
+
+    <div class="stat-box">
+        <i class="fa-solid fa-users text-primary"></i>
+        <span class="stat-label">Servings</span>
+        <strong id="servings" class="stat-value">4 people</strong>
+    </div>
+</div>
+                </section>
+
+<section class="details-section">
+                     <div class="recipe-tags-wrapper mb-3">
+    <div class="tag-box">
+        <span class="recipe-tag tag-green" id="meal-level"  style="border-radius: 30px; padding: 6px;">Intermediate</span>
+    </div>
+    
+    <div class="tag-box">
+        <span class="recipe-tag tag-blue" id="meal-cuisine" style="border-radius: 30px; padding: 6px;">Italian</span>
+    </div>
+</div>
+<div class="header-with-actions d-flex justify-content-between align-items-start">
+        
+        <div class="text-content">
+            <h2 id="meal-name" class="meal-title">Creamy Spaghetti Carbonara</h2>
+            <p id="meal-description" class="meal-desc">A classic Italian pasta dish with eggs, cheese, and pancetta</p>
+        </div>
+
+      <div class="actions-container-red px-4 ">
+        <button class="btn-action-white"><i class="fa-solid fa-bookmark"></i></button>
+        <button class="btn-action-white"><i class="fa-solid fa-share-nodes"></i></button>
+    </div>
+    </div>
+
+                   
+                    <div id="extended-time-alert" class="custom-alert d-none mb-4">
+                        <div class="alert-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                        <div class="alert-content">
+                            <h6 class="alert-title">Extended Preparation Time</h6>
+                            <p class="alert-text">This recipe requires more than 45 minutes to prepare. Plan accordingly!</p>
+                        </div>
+                    </div>
+
+                    <ul class="nav nav-tabs custom-tabs mt-4" id="recipeTabs" role="tablist">
+                        <li class="nav-item">
+                            <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#ingredients" type="button">
+                                <i class="fa-solid fa-list-ul me-2"></i>Ingredients
+                            </button>
+                        </li>
+                        <li class="nav-item">
+                            <button class="nav-link" data-bs-toggle="tab" data-bs-target="#instructions" type="button">
+                                <i class="fa-solid fa-book-open me-2"></i>Instructions
+                            </button>
+                        </li>
+                        <li class="nav-item">
+                            <button class="nav-link" data-bs-toggle="tab" data-bs-target="#nutrition" type="button">
+                                <i class="fa-solid fa-chart-pie me-2"></i>Nutrition
+                            </button>
+                        </li>
+                        <li class="nav-item">
+                            <button class="nav-link" data-bs-toggle="tab" data-bs-target="#tips" type="button">
+                                <i class="fa-regular fa-lightbulb me-2"></i>Chef's Tips
+                            </button>
+                        </li>
+                    </ul>
+
+                 <div class="tab-content mt-4 scrollable-content" id="recipeTabsContent">
+    <div class="tab-pane fade show active recipe-inner-card" id="ingredients" role="tabpanel">
+        <ul id="ingredients-list" class="list-unstyled mb-0">
+            <li class="recipe-step-item">
+            <span class="step-number">1</span>
+            <p class="step-text" >400g spaghetti pasta</p>
+        </li>
+        <li class="recipe-step-item">
+            <span class="step-number">2</span>
+            <p class="step-text">200g pancetta or guanciale, diced</p>
+        </li>
+        <li class="recipe-step-item">
+            <span class="step-number">3</span>
+            <p class="step-text">4 large eggs</p>
+        </li>
+        <li class="recipe-step-item">
+            <span class="step-number">4</span>
+            <p class="step-text">100g Pecorino Romano cheese, grated</p>
+        </li>
+        <li class="recipe-step-item">
+            <span class="step-number">5</span>
+            <p class="step-text">50g Parmesan cheese, grated</p>
+        </li>
+        <li class="recipe-step-item">
+            <span class="step-number">6</span>
+            <p class="step-text">Freshly ground black pepper</p>
+        </li>
+        <li class="recipe-step-item">
+            <span class="step-number">7</span>
+            <p class="step-text">Salt for pasta water</p>
+        </li> 
+        </ul>
+    </div>
+    
+    <div class="tab-pane fade" id="instructions" role="tabpanel">
+        <div id="instructions-container">
+            <div class="instruction-item">
+            <div class="step-badge">1</div>
+            <div class="step-content">
+                <p>Bring a large pot of salted water to a rolling boil. Cook the spaghetti until al dente.</p>
+            </div>
+        </div>
+        <div class="instruction-item">
+            <div class="step-badge">2</div>
+            <div class="step-content">
+                <p>While the pasta is cooking, heat a large skillet over medium heat and add diced pancetta.</p>
+            </div>
+        </div>
+        <div class="instruction-item">
+            <div class="step-badge">3</div>
+            <div class="step-content">
+                <p>In a medium bowl, whisk together the eggs, Pecorino Romano, and Parmesan cheese.</p>
+            </div>
+        </div>
+        <div class="instruction-item">
+            <div class="step-badge">4</div>
+            <div class="step-content">
+                <p>Reserve about 1 cup of the pasta cooking water, then drain the spaghetti thoroughly.</p>
+            </div>
+        </div>
+        <div class="instruction-item">
+            <div class="step-badge">5</div>
+            <div class="step-content">
+                <p>Add the hot pasta to the skillet with the pancetta and toss well to coat in the fat.</p>
+            </div>
+        </div>
+        <div class="instruction-item">
+            <div class="step-badge">6</div>
+            <div class="step-content">
+                <p>Remove from heat and pour in the egg mixture, stirring quickly until creamy and thick.</p>
+            </div>
+        </div>
+        </div>
+    </div>
+    
+    <div class="tab-pane fade " id="nutrition" role="tabpanel">
+        <div id="nutrition-grid" class="row g-2">
+            <div class="col-6">
+            <div class="nutrition-card">
+                <div class="nutrition-info">
+                    <span class="icon-box bg-orange-light"><i class="fa-solid fa-fire text-orange"></i></span>
+                    <span class="nutrition-label">Calories</span>
+                </div>
+                <strong class="nutrition-value"><span id="meal-calories">520</span> kcal</strong>
+            </div>
+        </div>
+
+        <div class="col-6">
+            <div class="nutrition-card">
+                <div class="nutrition-info">
+                    <span class="icon-box bg-blue-light"><i class="fa-solid fa-dumbbell text-blue"></i></span>
+                    <span class="nutrition-label">Protein</span>
+                </div>
+                <strong class="nutrition-value"><span id="meal-protein">28</span>g</strong>
+            </div>
+        </div>
+
+        <div class="col-6">
+            <div class="nutrition-card">
+                <div class="nutrition-info">
+                    <span class="icon-box bg-yellow-light"><i class="fa-solid fa-wheat-awn text-yellow"></i></span>
+                    <span class="nutrition-label">Carbohydrates</span>
+                </div>
+                <strong class="nutrition-value"><span id="meal-carbs">62</span>g</strong>
+            </div>
+        </div>
+
+        <div class="col-6">
+            <div class="nutrition-card">
+                <div class="nutrition-info">
+                    <span class="icon-box bg-red-light"><i class="fa-solid fa-droplet text-red"></i></span>
+                    <span class="nutrition-label">Fat</span>
+                </div>
+                <strong class="nutrition-value"><span id="meal-fat">18</span>g</strong>
+            </div>
+        </div>
+        </div>
+    </div>
+    
+    <div class="tab-pane fade" id="tips" role="tabpanel">
+        <div id="tips-container">
+            <div class="chef-tip-item">
+            <span class="tip-check-icon"><i class="fa-solid fa-circle-check"></i></span>
+            <p class="tip-text">Use fresh eggs at room temperature for a creamier sauce.</p>
+        </div>
+
+        <div class="chef-tip-item">
+            <span class="tip-check-icon"><i class="fa-solid fa-circle-check"></i></span>
+            <p class="tip-text">Never use cream! The creaminess comes from the cheese and pasta water.</p>
+        </div>
+
+        <div class="chef-tip-item">
+            <span class="tip-check-icon"><i class="fa-solid fa-circle-check"></i></span>
+            <p class="tip-text">Save some pasta water to adjust the sauce consistency at the end.</p>
+        </div>
+        <div class="chef-tip-item">
+            <span class="tip-check-icon"><i class="fa-solid fa-circle-check"></i></span>
+            <p class="tip-text">Save some pasta water to adjust the sauce consistency at the end.</p>
+        </div>
+        </div>
+    </div>
+</div>
+
+                    <div class="action-footer mt-auto pt-4">
+                        <button onclick="nextRecipe()" id= "try-another-btn" class="btn btn-orange-main py-3">
+                            <i class="fa-solid fa-arrows-rotate me-2"></i> Try Another Recipe
+                        </button>
+                    </div>
+
+                </section>
+            </div>
+        </div>
+    </main>
+    
+    <script src="JAVA/bootstrap.bundle.min.js"></script>
+    <script src="JAVA/main.js"></script>
+</body>
+</html>
